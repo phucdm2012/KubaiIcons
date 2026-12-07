@@ -3,7 +3,7 @@
 </p>
 
 <div align="center">
-  <sub>Original project owner: <a href="https://github.com">kubai087</a></sub>
+  <sub>Original project owner: <a href="https://github.com/kubai087/kubai-icons">kubai087</a></sub>
 </div>
 
 <h1 align="center">Kubai Icons Python Lib</h1>
