@@ -20,5 +20,5 @@ python3 -m pip install kubai-icons
 from KubaiIconsLib import KubaiIcon
 
 icon = KubaiIcon(size=86, color="000000", name="folder", variant="soft")
-icon.preview()
+icon.preview_icon()
 ```
