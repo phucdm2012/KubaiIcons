@@ -16,9 +16,20 @@ python3 -m pip install kubai-icons
 
 ## How to use
 
+Preview the icon:
 ```python
 from KubaiIconsLib import KubaiIcon
 
 icon = KubaiIcon(size=86, color="000000", name="folder", variant="soft")
 icon.preview_icon()
 ```
+
+Get the icon:
+```python
+import KubaiIconsLib.KubaiIcon as kbi
+
+kbi_icon = kbi(size=24, color="56989B", name="alarm-clock", variant="color")
+icon = kbi_icon.get_icon()
+```
+
+Icon compilation page: [Kubai design](https://icons.kubai.design/icons/)
