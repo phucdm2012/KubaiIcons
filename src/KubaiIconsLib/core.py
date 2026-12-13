@@ -10,12 +10,20 @@ class KubaiIcons(Icon):
     def __init__(
         self,
         size: int = 32,
+        style: str = "duo-tone",
         badge: str | None = None,
         name: str = "folder",
         color: str = "#000000",
         variant: str = "color",
-    ):
-        super().__init__(size, badge, name, color, variant)
+    ) -> None:
+        super().__init__(
+            size=size,
+            style=style,
+            badge=badge,
+            name=name,
+            color=color,
+            variant=variant,
+        )
 
     def preview_icon(self):
         self._preview_app, self._preview_window = show_icon_preview(self.get_icon())
@@ -23,4 +31,4 @@ class KubaiIcons(Icon):
 
 
 if __name__ == "__main__":
-    KubaiIcons(32).preview_icon()
+    KubaiIcons(32, "line", color="ffffff").preview_icon()

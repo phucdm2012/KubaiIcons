@@ -1,0 +1,11 @@
+pyproject.toml
+src/KubaiIconsLib/__init__.py
+src/KubaiIconsLib/core.py
+src/KubaiIconsLib/icon.py
+src/KubaiIconsLib/preview.py
+src/kubai_icons.egg-info/PKG-INFO
+src/kubai_icons.egg-info/SOURCES.txt
+src/kubai_icons.egg-info/dependency_links.txt
+src/kubai_icons.egg-info/requires.txt
+src/kubai_icons.egg-info/top_level.txt
+test/test_core.py
