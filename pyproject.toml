@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "kubai-icons"
-version = "1.0.0b1"
+version = "1.0.0b2"
 description = "Python client for Kubai Icons"
 requires-python = ">=3.11"
 dependencies = [
