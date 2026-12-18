@@ -3,7 +3,8 @@
 </p>
 
 <div align="center">
-  <sub>Original project owner: <a href="https://github.com/kubai087/kubai-icons">kubai087</a></sub>
+  <sub>Original project owner: <a href="https://github.com/kubai087/kubai-icons">kubai087</a></sub><br>
+  <sub>v1.0.0b2</sub>
 </div>
 
 <h1 align="center">Kubai Icons Python Library</h1>
@@ -129,4 +130,7 @@ pytest
 
 ## Icon Catalog
 
-Browse available names and styles in the [Kubai Icons catalog](https://icons.kubai.design/icons/).
+<sub>Browse available names and styles in the [Kubai Icons catalog](https://icons.kubai.design/icons/).<sub>
+
+<sub>X: [kubai087](https://x.com/Kubai087) • App Icons: [App Icons](https://t.co/oAHM9bmcVq) • Icon Pack & Skill [Icon Pack & Skill](https://t.co/oPVo0h6yeU) • Extension [Extension](https://t.co/ilQfedegp6)</sub>
+</sub>
